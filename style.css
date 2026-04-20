@@ -1,13 +1,11 @@
-/* Custom Properties / Tokens */
 :root {
-    /* Premium Dark Theme Palette */
     --bg-color: #0f172a;
     --card-bg: #1e293b;
     --text-primary: #f8fafc;
     --text-secondary: #94a3b8;
-    --primary-color: #3b82f6; /* Beautiful Blue */
+    --primary-color: #3b82f6; 
     --primary-hover: #2563eb;
-    --accent-color: #8b5cf6; /* Purple Accent for Gradients */
+    --accent-color: #8b5cf6; 
     --border-color: rgba(255, 255, 255, 0.08);
     --glass-bg: rgba(15, 23, 42, 0.75);
     --transition: all 0.3s ease-in-out;
@@ -31,7 +29,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Typography */
 h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
     margin-bottom: 1rem;
@@ -70,14 +67,12 @@ a {
     border-radius: 2px;
 }
 
-/* Highlight Text Gradient */
 .highlight {
     background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
-/* Base Buttons */
 .btn {
     display: inline-block;
     padding: 0.8rem 2rem;
@@ -110,7 +105,6 @@ a {
     border-color: var(--text-secondary);
 }
 
-/* Navbar */
 .navbar {
     position: fixed;
     top: 0;
@@ -198,12 +192,10 @@ a {
     color: var(--primary-color);
 }
 
-/* Generic Section Padding */
 section {
     padding: 7rem 0;
 }
 
-/* Hero Section */
 .hero {
     min-height: 100vh;
     display: flex;
@@ -250,7 +242,6 @@ section {
     width: 400px;
     height: 400px;
     object-fit: cover;
-    /* Soft Morphing Shape for modern look */
     border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
     animation: morph 8s ease-in-out infinite;
     box-shadow: 0 10px 40px rgba(59, 130, 246, 0.2);
@@ -263,7 +254,6 @@ section {
     100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
 }
 
-/* About Section */
 .about {
     background-color: var(--card-bg);
 }
@@ -320,7 +310,6 @@ section {
     color: var(--text-secondary);
 }
 
-/* Projects Section */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -377,7 +366,6 @@ section {
     font-size: 0.95rem;
 }
 
-/* Contact Section */
 .contact {
     background-color: var(--card-bg);
 }
@@ -431,7 +419,6 @@ section {
     margin-top: 1rem;
 }
 
-/* Footer Section */
 .footer {
     background-color: #080b14;
     padding: 3rem 0;
@@ -488,7 +475,6 @@ section {
     transform: translateY(-3px);
 }
 
-/* Media Queries for Responsiveness */
 @media screen and (max-width: 900px) {
     .hero-content {
         flex-direction: column-reverse;
@@ -516,7 +502,7 @@ section {
 
     .nav-links {
         position: fixed;
-        top: 73px; /* Just below navbar */
+        top: 73px; 
         right: -100%;
         background: var(--card-bg);
         flex-direction: column;
